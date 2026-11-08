@@ -105,5 +105,7 @@ If you have a historical language you'd like supported, an old book worth preser
 
 **The past shouldn't be forgotten just because we stopped speaking its languages.**
 
-*Historical Book AI Translator — Active Development*![alt](url)
+*Historical Book AI Translator — Active Development*!
+
+
 <img width="1280" height="640" alt="github_social_preview_under_1MB" src="https://github.com/user-attachments/assets/a4a0a7c2-8d38-432a-b8f3-aa3bf9ccfb2d" />
